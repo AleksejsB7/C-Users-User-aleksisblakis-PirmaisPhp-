@@ -25,7 +25,6 @@
 
     <form method="POST" action="people.php">
         <input type="Submit" value="Request people"><br>
-        <form>
-</body>
+    <form>
 
 </html>
